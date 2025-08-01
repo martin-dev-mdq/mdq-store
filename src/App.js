@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="App">
       <NavBar />
-      <ItemListContainer greeting="¡Bienvenido a nuestra tienda online!" />
+      <ItemListContainer mensaje="¡Bienvenido a nuestra tienda online!" />
     </div>
   );
 }
